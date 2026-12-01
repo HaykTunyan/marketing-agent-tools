@@ -1,0 +1,1 @@
+Post 3: Warm up with local cuisine in Goris, the culinary capital of Syunik. Try the famous khinkali and shkembe chube, and enjoy the cozy atmosphere of Goris restaurants. #SyunikDreams #GorisCuisine #WarmHospitality
